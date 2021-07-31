@@ -1,1 +1,16 @@
-Welcome to the Markdown-practice wiki!
+# Welcome to the Markdown-practice wiki!
+
+* 1. * sghajdbsjd
+* 1. * jasdhkjdxnksj
+* 1. * ajsdnajksjaL
+* 1. * asjnaksjsak
+
+
+## create a table
+
+|Enrollment ID| Name| Marks| Grade|
+---|---|---|---
+|1| Pranita| 90| A2|
+
+
+## upload an image
